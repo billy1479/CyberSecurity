@@ -1,5 +1,14 @@
+---
+tech: [python, security]
+---
+
 # Cyber Security
 
-## Year 2 CyberSecurity Module
+## What it is
 
-This repo contains workbooks and scripts for the cybersecurity module practicals in second year.
+Workbooks and scripts for the second-year cyber security module practicals. The servers are deliberately vulnerable teaching examples; run them only locally.
+
+## Contents
+
+- `Week1/` — simple HTTP servers, basic authentication and password guessing
+- `Week3/` — path traversal practical (see its readme)
